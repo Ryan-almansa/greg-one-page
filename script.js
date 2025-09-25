@@ -1,5 +1,3 @@
-// === SCRIPT POUR FONCTIONNALITÉS INTERACTIVES ===
-
 // Animation au scroll
 window.addEventListener('scroll', function () {
     const articles = document.querySelectorAll('.secondary-article');
@@ -21,16 +19,16 @@ document.querySelectorAll('.secondary-article').forEach(article => {
     article.style.transition = 'all 0.6s ease';
 });
 
-// Gestion des liens de navigation
+// Gestion  lien de navigation
 document.querySelectorAll('.nav-bar a').forEach(link => {
     link.addEventListener('click', function (e) {
         e.preventDefault();
-        // Ici vous pouvez ajouter une logique de navigation
+        // Ici ajoute  logique de navigation
         console.log('Navigation vers:', this.textContent);
     });
 });
 
-// Effet hover sur les images
+// Effet hover img
 document.querySelectorAll('.article-image, .secondary-image').forEach(img => {
     img.addEventListener('mouseenter', function () {
         this.style.transition = 'transform 0.3s ease';
