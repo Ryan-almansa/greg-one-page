@@ -1,13 +1,165 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>one page gregouze le kebab</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Le Journal Moderne - Édition Spéciale</title>
+    
 </head>
 <body>
-    
+    <!-- EN-TÊTE DU JOURNAL -->
+    <div class="container">
+        <header class="header">
+            <h1 class="journal-title">LE JOURNAL MODERNE</h1>
+            <p class="journal-subtitle">Votre source d'information de confiance</p>
+            <div class="header-info">
+                <span>Édition du 25 Septembre 2025</span>
+                <span>Prix: 2,50€</span>
+                <span>www.journal-moderne.fr</span>
+            </div>
+        </header>
 
-    kkkk
+        <!--  NAVIGATION Potentiel -->
+        <nav class="nav-bar">
+            <a href="#actualites">Actualités</a>
+            <a href="#economie">Économie</a>
+            <a href="#culture">Culture</a>
+            <a href="#sport">Sport</a>
+            <a href="#international">International</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- CONTENU PRINCIPAL -->
+        <main class="main-content">
+            <!-- COLONNE PRINCIPALE -->
+            <section class="main-column">
+                <!-- ARTICLE PRINCIPAL -->
+                <article class="article-main">
+                    <h2 class="article-title">Titre de l'Article Principal</h2>
+                    <div class="article-meta">
+                        Par Nom de l'Auteur • Publié le 25 septembre 2025 • Actualités
+                    </div>
+                    
+                    <!-- IMAGE PRINCIPALE -->
+                    <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&h=300&fit=crop&crop=center" 
+                         alt="Image de l'article principal" 
+                         class="article-image">
+                    
+                    <!--ARTICLE -->
+                    <div class="article-content">
+                        <p>Voici le début de votre article principal. Ce paragraphe d'introduction doit captiver l'attention du lecteur et présenter les points essentiels de l'actualité que vous souhaitez couvrir. <span class="highlight">Les éléments importants</span> peuvent être mis en évidence de cette façon.</p>
+                        
+                        <p>Développez ici votre sujet avec des informations détaillées, des analyses pertinentes et des données factuelles. Le style journalistique privilégie la clarté, la précision et l'objectivité dans la présentation des faits.</p>
+                        
+                        <p>N'hésitez pas à structurer votre article en plusieurs paragraphes pour faciliter la lecture et permettre une progression logique de l'information. Chaque paragraphe devrait développer un aspect spécifique du sujet traité.</p>
+                    </div>
+
+                    <!-- Je part en couille   -->
+                    <div class="info-box">
+                        <h3 class="info-box-title">À retenir</h3>
+                        <p>Utilisez cet encadré pour mettre en avant les informations clés, les chiffres importants ou les points essentiels que les lecteurs doivent retenir de votre article.</p>
+                    </div>
+                </article>
+
+                <!-- impro total -->
+                <div class="quote-box">
+                    Cette zone est parfaite pour insérer une citation marquante, un témoignage important ou une déclaration officielle qui enrichit votre article principal.
+                    <div class="quote-author">- Nom de la personnalité citée</div>
+                </div>
+
+                <!-- ARTICLE SECONDAIRE DANS LA COLONNE PRINCIPALE -->
+                <article class="article-main">
+                    <h2 class="article-title">Second Article Important</h2>
+                    <div class="article-meta">
+                        Par Autre Auteur • Publié le 25 septembre 2025 • Économie
+                    </div>
+                    
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=300&fit=crop&crop=center" 
+                         alt="Image du second article" 
+                         class="article-image">
+                    
+                    <div class="article-content">
+                        <p>Voici l'espace pour votre deuxième article principal. Vous pouvez traiter d'un sujet différent ou complémentaire au premier article. La mise en page reste cohérente pour maintenir l'identité visuelle de votre journal.</p>
+                        
+                        <p>Adaptez le contenu selon vos besoins éditoriaux tout en conservant la structure professionnelle qui donne crédibilité à votre publication.</p>
+                    </div>
+                </article>
+            </section>
+
+            <!-- COLONNE SECONDAIRE -->
+            <aside class="secondary-articles">
+                <!-- Article shor 1 -->
+                <article class="secondary-article">
+                    <h3 class="secondary-title">Brève Actualité 1</h3>
+                    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=400&h=150&fit=crop&crop=center" 
+                         alt="Image brève 1" 
+                         class="secondary-image">
+                    <div class="secondary-content">
+                        <p>Résumé concis d'une actualité importante. Ces articles courts permettent de couvrir plus de sujets et d'offrir une vue d'ensemble de l'actualité du jour.</p>
+                    </div>
+                </article>
+
+                <!-- Article shor 2 -->
+                <article class="secondary-article">
+                    <h3 class="secondary-title">Brève Actualité 2</h3>
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=400&h=150&fit=crop&crop=center" 
+                         alt="Image brève 2" 
+                         class="secondary-image">
+                    <div class="secondary-content">
+                        <p>Autre information pertinente présentée de manière synthétique. Cette section latérale est parfaite pour les news flash, les mises à jour ou les sujets complémentaires.</p>
+                    </div>
+                </article>
+
+                <!-- Article short 3 -->
+                <article class="secondary-article">
+                    <h3 class="secondary-title">Culture & Société</h3>
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=150&fit=crop&crop=center" 
+                         alt="Image culture" 
+                         class="secondary-image">
+                    <div class="secondary-content">
+                        <p>Section dédiée aux actualités culturelles, événements sociaux ou sujets de société. Variez les thématiques pour enrichir votre contenu éditorial.</p>
+                    </div>
+                </article>
+
+                <!-- info diverse -->
+                <div class="info-box">
+                    <h3 class="info-box-title">Informations Pratiques</h3>
+                    <p><strong>Météo:</strong> Ensoleillé, 22°C<br>
+                    <strong>Événements:</strong> Festival de la ville ce weekend<br>
+                    <strong>Transport:</strong> Travaux ligne A du métro</p>
+                </div>
+            </aside>
+        </main>
+
+        <!-- fetichiste de page -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Rédaction: redaction@journal-moderne.fr<br>
+                    Publicité: pub@journal-moderne.fr<br>
+                    Tél: +33 1 23 45 67 89</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <p>Facebook | Twitter | Instagram<br>
+                    LinkedIn | YouTube<br>
+                    Newsletter hebdomadaire</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <p>Archives numériques<br>
+                    Abonnements<br>
+                    Espace annonceurs</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 Le Journal Moderne. Tous droits réservés. | Mentions légales | Politique de confidentialité</p>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+
 </body>
 </html>
